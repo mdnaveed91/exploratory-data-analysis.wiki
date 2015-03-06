@@ -1,0 +1,1 @@
+![](C:\Users\naveed\Desktop\plot1.png)
